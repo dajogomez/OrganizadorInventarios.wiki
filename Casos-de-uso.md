@@ -2,4 +2,4 @@
 
 | Código| Nombre corto | Prioridad | 
 |-------------------------|---------------|-------------------------|
-| [CU_001](CU_001-Almacenar-un-destino-de-viaje) | recibir un documento de Excel.   | Alta | 
+| [CU_001](CU_001-recibir un documento de Excel) | recibir un documento de Excel.   | Alta | 
