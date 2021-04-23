@@ -28,6 +28,6 @@
 
 | Paso | Solución|
 | -----| ---- |
-| 2. No hay ningún archivo | 3.1. No almacena  |
-|  | 3.2. Mensaje en pantalla "no hay ningún archivo"|
-|  | 3.3. Volver a la pantalla|
+| 2. No hay ningún archivo | 2.1. No almacena  |
+|  | 2.2. Mensaje en pantalla "no hay ningún archivo"|
+|  | 2.3. Volver a la pantalla|
