@@ -5,13 +5,13 @@
 | -----| ---- |
 | Autor | Juan Esteban Gómez  |
 | Nombre | recibir un documento de Excel |
-| Descripción | Debe recibir un documento de Excel para que a traves de el se pueda obtener la información para realizar el reporte y el seguimiento pertinente |
-| Datos entrada| nombre de país, fecha inicio y fecha de fin |
+| Descripción | Debe recibir un documento de Excel para que a través de el se pueda obtener la información para realizar el reporte y el seguimiento pertinente |
+| Datos entrada| código, nombre, fecha de vencimiento, la fecha de registro y valor de cada producto y la cantidad comprada. |
 | Datos salida| N/A |
 | Actor | usuario |
-| Requerimiento  base  | RQ01|
-| Precondiciones  | Cargar la lista de 192 países . N/A|
-| Postcondiciones | Regresar a la pantalla que lo invocó |
+| Requerimiento  base  | RQ_001|
+| Precondiciones  | Tener un archivo de Excel para cargar con los siguientes datos: código, nombre, fecha de vencimiento, la fecha de registro y valor de cada producto y la cantidad comprada   . N/A|
+| Postcondiciones | N/A |
 | Mockup| Se llega haciendo click en el botón registrar viaje. ![Demo (1)](https://user-images.githubusercontent.com/54365595/115477272-32770b80-a209-11eb-8186-ea46ac5a2655.png)|
 
 ## Flujo
