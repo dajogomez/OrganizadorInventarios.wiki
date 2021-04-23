@@ -5,7 +5,7 @@
 | -----| ---- |
 | Autor | Juan Esteban Gómez  |
 | Nombre | recibir un documento de Excel |
-| Descripción | Persistir la información de país, fecha de inicio y fecha de fin de viaje. El país se selecciona de una lista de 192 opciones. Las fechas deben ser mayores a hoy. Al guardar debe mostrar el mensaje "Se creo el nuevo viaje"  |
+| Descripción | Debe recibir un documento de Excel para que a traves de el se pueda obtener la información para realizar el reporte y el seguimiento pertinente |
 | Datos entrada| nombre de país, fecha inicio y fecha de fin |
 | Datos salida| N/A |
 | Actor | usuario |
