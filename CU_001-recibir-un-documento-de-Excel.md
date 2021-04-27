@@ -27,6 +27,7 @@
 
 | Paso | Solución|
 | -----| ---- |
-| 2. No hay ningún archivo | |
-|  | 2.1. Mensaje en pantalla "no hay ningún archivo"|
-|  | 2.3. Volver a la pantalla|
+| 2. No hay ningún archivo |2.1. Mensaje en pantalla "no hay ningún archivo" |
+|  |  2.2. Volver a la pantalla|
+| 3. El archivo está vacío  | 3.1. Mensaje en pantalla "no hay ningún archivo"|
+|  |  3.2. Volver a la pantalla|
