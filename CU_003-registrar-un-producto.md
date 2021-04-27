@@ -4,13 +4,13 @@
 | Campo| Información|
 | -----| ---- |
 | Autor | Juan Esteban Gómez  |
-| Nombre | generar un reporte |
-| Descripción | Debe generar un reporte donde se muestren los productos del inventario con el siguiente formato: código del producto / nombre del producto / cantidad disponible / cantidad de ventas / valor ventas totales del producto |
-| Datos entrada| código del producto, nombre del producto, fecha de vencimiento, valor de cada producto y la cantidad comprada. |
-| Datos salida| archivo txt |
-| Actor | Jorge Enrique Zambrano Moreno |
+| Nombre | Registrar un producto |
+| Descripción | Debe poder registrar nuevos productos al inventario pidiendo los siguientes datos: código, nombre, fecha de vencimiento, la fecha de registro y valor de cada producto y la cantidad comprada  |
+| Datos entrada| código, nombre, fecha de vencimiento, la fecha de registro y valor de cada producto y la cantidad comprada |
+| Datos salida| N/A |
+| Actor | Usuario |
 | Requerimiento  base  | RQ_002|
-| Precondiciones  | Tener un archivo de Excel para cargar con los siguientes datos: código del producto, nombre del producto, fecha de vencimiento, valor de cada producto y la cantidad comprada.   . N/A|
+| Precondiciones  | Tener un archivo de Excel para cargar con los siguientes campos: código del producto, nombre del producto, fecha de vencimiento, valor de cada producto y la cantidad comprada    . N/A|
 | Postcondiciones | N/A |
 | Mockup| |
 
@@ -18,22 +18,17 @@
 
 | Actor | Sistema|
 | -----| ---- |
-| 1. usa el botón para generar el reporte |  |
-| | 2. busca el archivo de Excel  |
-| | 3. verifica que los datos estén diligenciados |
-| | 4. verifica que los datos del archivo corresponda a los tipos de datos requeridos |
-| | 5. toma la información del archivo de Excel  |
-| | 6. los guarda temporalmente  |
-| | 7. crea un archivo txt  |
-| | 8. pasa la información guardada al archivo txt  |
+| 1. llena los campos de registro |  |
+| 2. hace "Click" en el botón actualizar | 3. validar que los datos no están vacíos  |
+| | 4. validar que los datos correspondan al tipo de dato solicitado |
+| | 5. guarda los datos registrados en el archivo de Excel  |
 
 ## Excepciones
 
 | Paso | Solución|
 | -----| ---- |
-| 2. No hay ningún archivo |2.1. Mensaje en pantalla "no hay ningún archivo" |
-|  |  2.2. Volver a la pantalla|
-| 3. El archivo está vacío  | 3.1. Mensaje en pantalla "el archivo está vacío "|
-|  |  3.2. Volver a la pantalla|
-| 4. el tipo de dato no corresponde al campo requerido   | 4.1. Mensaje en pantalla "Alguno de los datos dentro del archivo no corresponde al tipo de dato requerido "|
-|  |  4.2. Volver a la pantalla|
+| 3. Los campos están vacíos  | 3.1. No guarda los datos registrados |
+|  |  3.2. Mensaje en pantalla "Los campos están vacíos |
+|  |  3.2. Volver a la ventana principal|
+| 4. el tipo de dato no corresponde al campo requerido   | 4.1. Mensaje en pantalla "Alguno de los datos digitados en los campos no corresponde al tipo de dato solicitado "|
+|  |  4.2. Volver a la ventana principal |
