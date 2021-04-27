@@ -12,7 +12,8 @@
 | Requerimiento  base  | RQ_001|
 | Precondiciones  | Tener un archivo de Excel para cargar con los siguientes datos: código, nombre, fecha de vencimiento, la fecha de registro y valor de cada producto y la cantidad comprada   . N/A|
 | Postcondiciones | N/A |
-| Mockup| |
+| Mockup| Muestra de la tabla 
+![tabla de Excel](https://user-images.githubusercontent.com/72029740/116322226-382c9e00-a781-11eb-8442-1745eaacd482.PNG) |
 
 ## Flujo
 
