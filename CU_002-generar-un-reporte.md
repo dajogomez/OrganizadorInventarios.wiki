@@ -21,7 +21,7 @@
 | 1. usa el botón para generar el reporte |  |
 | | 2. busca el archivo de Excel  |
 | | 3. verifica que los datos estén diligenciados |
-| | 4. verifica que el tipo de dato corresponda al campo requerido |
+| | 4. verifica que los datos del archivo corresponda a los tipos de datos requeridos |
 | | 5. toma la información del archivo de Excel  |
 | | 6. los guarda temporalmente  |
 | | 7. crea un archivo txt  |
@@ -35,4 +35,5 @@
 |  |  2.2. Volver a la pantalla|
 | 3. El archivo está vacío  | 3.1. Mensaje en pantalla "el archivo está vacío "|
 |  |  3.2. Volver a la pantalla|
-| 4. el tipo de dato no corresponde al campo requerido   | 4.1. Mensaje en pantalla "el archivo está vacío "|
+| 4. el tipo de dato no corresponde al campo requerido   | 4.1. Mensaje en pantalla "Alguno de los datos dentro del archivo no corresponde al tipo de dato requerido "|
+|  |  4.2. Volver a la pantalla|
