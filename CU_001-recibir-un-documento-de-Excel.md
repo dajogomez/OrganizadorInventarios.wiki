@@ -21,13 +21,12 @@
 | 1. guarda el archivo en la carpeta del proyecto |  |
 | | 2. busca el archivo de Excel  |
 | | 3. verifica que los datos estén diligenciados |
-| | 4. guarda los datos |
-| | 5. Mostrar en pantalla el mensaje de éxito |
+| | 4. Mostrar en pantalla el mensaje de éxito |
 
 ## Excepciones
 
 | Paso | Solución|
 | -----| ---- |
-| 2. No hay ningún archivo | 2.1. No almacena  |
-|  | 2.2. Mensaje en pantalla "no hay ningún archivo"|
+| 2. No hay ningún archivo | |
+|  | 2.1. Mensaje en pantalla "no hay ningún archivo"|
 |  | 2.3. Volver a la pantalla|
