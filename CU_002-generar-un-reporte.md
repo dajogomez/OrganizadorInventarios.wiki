@@ -1,16 +1,16 @@
-### recibir un documento de Excel
+### Generar un reporte 
 ## Identificación
 
 | Campo| Información|
 | -----| ---- |
 | Autor | Juan Esteban Gómez  |
-| Nombre | recibir un documento de Excel |
-| Descripción | Debe recibir un documento de Excel para que a través de el se pueda obtener la información para realizar el reporte y el seguimiento pertinente |
-| Datos entrada| código, nombre, fecha de vencimiento, la fecha de registro y valor de cada producto y la cantidad comprada. |
-| Datos salida| N/A |
-| Actor | usuario |
-| Requerimiento  base  | RQ_001|
-| Precondiciones  | Tener un archivo de Excel para cargar con los siguientes datos: código, nombre, fecha de vencimiento, la fecha de registro y valor de cada producto y la cantidad comprada   . N/A|
+| Nombre | generar un reporte |
+| Descripción | Debe generar un reporte donde se muestren los productos del inventario con el siguiente formato: código del producto / nombre del producto / cantidad disponible / cantidad de ventas / valor ventas totales del producto |
+| Datos entrada| código del producto, nombre del producto, fecha de vencimiento, valor de cada producto y la cantidad comprada. |
+| Datos salida| archivo txt |
+| Actor | Jorge Enrique Zambrano Moreno |
+| Requerimiento  base  | RQ_002|
+| Precondiciones  | Tener un archivo de Excel para cargar con los siguientes datos: código del producto, nombre del producto, fecha de vencimiento, valor de cada producto y la cantidad comprada.   . N/A|
 | Postcondiciones | N/A |
 | Mockup| |
 
@@ -18,7 +18,7 @@
 
 | Actor | Sistema|
 | -----| ---- |
-| 1. guarda el archivo en la carpeta del proyecto |  |
+| 1. usa el botón para generar el reporte |  |
 | | 2. busca el archivo de Excel  |
 | | 3. verifica que los datos estén diligenciados |
 | | 4. Mostrar en pantalla el mensaje de éxito |
