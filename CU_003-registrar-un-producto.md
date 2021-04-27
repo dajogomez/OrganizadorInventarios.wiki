@@ -12,7 +12,7 @@
 | Requerimiento  base  | RQ_002|
 | Precondiciones  | Tener un archivo de Excel para cargar con los siguientes campos: código del producto, nombre del producto, fecha de vencimiento, valor de cada producto y la cantidad comprada    . N/A|
 | Postcondiciones | N/A |
-| Mockup| |
+| Mockup| ![Actualizacion](https://user-images.githubusercontent.com/72029740/116322504-d9b3ef80-a781-11eb-8c85-ab9c1235ac3c.PNG) |
 
 ## Flujo
 
