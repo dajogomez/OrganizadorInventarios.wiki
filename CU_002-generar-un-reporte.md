@@ -33,7 +33,9 @@
 | -----| ---- |
 | 2. No hay ningún archivo |2.1. Mensaje en pantalla "no hay ningún archivo" |
 |  |  2.2. Volver a la pantalla|
-| 3. El archivo está vacío  | 3.1. Mensaje en pantalla "el archivo está vacío "|
-|  |  3.2. Volver a la pantalla|
-| 4. el tipo de dato no corresponde al campo requerido   | 4.1. Mensaje en pantalla "Alguno de los datos dentro del archivo no corresponde al tipo de dato requerido "|
-|  |  4.2. Volver a la pantalla|
+| 3. El archivo está vacío  | 3.1. no guarda la información en el txt|
+|  | 3.1. Mensaje en pantalla "el archivo está vacío " |
+|  |  3.2. Volver a la ventana principal |
+| 4. el tipo de dato no corresponde al campo requerido   | 4.1. no guarda la información en el txt |
+|  |  4.2. Mensaje en pantalla "Alguno de los datos dentro del archivo no corresponde al tipo de dato requerido "|
+|  |  4.3. Volver a la ventana principal |
