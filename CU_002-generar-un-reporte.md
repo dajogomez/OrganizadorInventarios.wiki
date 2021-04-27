@@ -8,7 +8,7 @@
 | Descripción | Debe generar un reporte donde se muestren los productos del inventario con el siguiente formato: código del producto / nombre del producto / cantidad disponible / cantidad de ventas / valor ventas totales del producto |
 | Datos entrada| código del producto, nombre del producto, fecha de vencimiento, valor de cada producto y la cantidad comprada. |
 | Datos salida| archivo txt |
-| Actor | Jorge Enrique Zambrano Moreno |
+| Actor | Usuario |
 | Requerimiento  base  | RQ_002|
 | Precondiciones  | Tener un archivo de Excel para cargar con los siguientes datos: código del producto, nombre del producto, fecha de vencimiento, valor de cada producto y la cantidad comprada.   . N/A|
 | Postcondiciones | N/A |
