@@ -27,7 +27,8 @@
 
 | Paso | Solución|
 | -----| ---- |
-| 3. Los campos están vacíos  | 3.1. No guarda los datos registrados |
+| 3. Los campos están vacíos  | |
+|  |  3.1. No guarda los datos registrados |
 |  |  3.2. Mensaje en pantalla "Los campos están vacíos |
 |  |  3.2. Volver a la ventana principal|
 | 4. el tipo de dato no corresponde al campo requerido   | 4.1. Mensaje en pantalla "Alguno de los datos digitados en los campos no corresponde al tipo de dato solicitado "|
