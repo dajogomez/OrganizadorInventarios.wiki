@@ -4,7 +4,7 @@
 | Autor | Juan Esteban Gómez  |
 | Nombre | conexión a base de datos |
 | Descripción | Debe hacer una conexión a una base de datos en donde se va a encontrar la información para realizar el reporte y el seguimiento pertinente |
-| Datos entrada| código, nombre, fecha de vencimiento, la fecha de registro y valor de cada producto y la cantidad comprada. |
+| Datos entrada| código, nombre, fecha de vencimiento, la fecha de registro y valor de cada producto , la cantidad comprada y la cantidad disponible. |
 | Datos salida| N/A |
 | Actor | usuario |
 | Requerimiento  base  | RQ_001|
