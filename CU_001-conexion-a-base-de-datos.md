@@ -1,5 +1,3 @@
-### recibir un documento de Excel
-## Identificación
 
 | Campo| Información|
 | -----| ---- |
@@ -10,7 +8,7 @@
 | Datos salida| N/A |
 | Actor | usuario |
 | Requerimiento  base  | RQ_001|
-| Precondiciones  | Tener una base de datos con los siguientes campos: código, nombre, fecha de vencimiento, la fecha de registro y valor de cada producto y la cantidad comprada   . N/A|
+| Precondiciones  | Tener una base de datos con los siguientes campos: código, nombre, fecha de vencimiento, la fecha de registro y valor de cada producto , la cantidad comprada y la cantidad disponible . N/A|
 | Postcondiciones | N/A |
 | Mockup| Muestra de la tabla ![tabla de Excel](https://user-images.githubusercontent.com/72029740/116322226-382c9e00-a781-11eb-8442-1745eaacd482.PNG) |
 
