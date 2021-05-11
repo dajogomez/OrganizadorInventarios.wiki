@@ -19,7 +19,8 @@
 | Actor | Sistema|
 | -----| ---- |
 | 1. llena los campos de registro |  |
-| 2. hace "Click" en el botón actualizar | 3. validar que los datos no están vacíos  |
+| 2. hace "Click" en el botón actualizar | |
+| |3. validar que los datos no están vacíos  |
 | | 4. validar que los datos correspondan al tipo de dato solicitado |
 | | 5. guarda los datos registrados en el archivo de Excel  |
 
@@ -27,9 +28,10 @@
 
 | Paso | Solución|
 | -----| ---- |
-| 3. Los campos están vacíos  | |
+| 3. Todos los campos están vacíos  | |
 |  |  3.1. No guarda los datos registrados |
 |  |  3.2. Mensaje en pantalla "Los campos están vacíos |
 |  |  3.2. Volver a la ventana principal|
-| 4. el tipo de dato no corresponde al campo requerido   | 4.1. Mensaje en pantalla "Alguno de los datos digitados en los campos no corresponde al tipo de dato solicitado "|
+| 4. Se digita una letra en un campo numérico   | |
+|  | 4.1. Mensaje en pantalla "Alguno de los datos digitados en los campos no corresponde al tipo de dato solicitado "|
 |  |  4.2. Volver a la ventana principal |
