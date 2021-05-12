@@ -6,7 +6,7 @@
 | Autor | Juan Esteban Gómez  |
 | Nombre | generar un reporte |
 | Descripción | Debe generar un reporte donde se muestren los productos del inventario con el siguiente formato: código del producto / nombre del producto / cantidad disponible / cantidad de ventas / valor ventas totales del producto |
-| Datos entrada| Código del producto, nombre del producto, valor de cada producto y la cantidad comprada. |
+| Datos entrada| Código del producto, nombre del producto, cantidad disponible, la cantidad comprada, valor de cada producto. |
 | Datos salida| archivo txt |
 | Actor | Usuario |
 | Requerimiento  base  | RQ_002|
