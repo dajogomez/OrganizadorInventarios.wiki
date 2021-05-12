@@ -22,7 +22,8 @@
 | 2. Hace "Click" en el botón actualizar | |
 | |3. Validar que los datos no están vacíos  |
 | | 4. Validar que los datos correspondan al tipo de dato solicitado |
-| | 5. Guarda los datos registrados en el archivo de Excel  |
+| | 5. conectar con la tabla y la base de datos  |
+| | 6. registrar los datos en la tabla de la base de datos   |
 
 ## Excepciones
 
@@ -30,8 +31,9 @@
 | -----| ---- |
 | 3. Todos los campos están vacíos  | |
 |  |  3.1. No guarda los datos registrados |
-|  |  3.2. Mensaje en pantalla "Los campos están vacíos |
+|  |  3.2. Mensaje en pantalla "algún campo está vacío |
 |  |  3.2. Volver a la ventana principal|
 | 4. Se digita una letra en un campo numérico   | |
-|  | 4.1. Mensaje en pantalla "Alguno de los datos digitados en los campos no corresponde al tipo de dato solicitado "|
-|  |  4.2. Volver a la ventana principal |
+|  | 4.1. Mensaje en pantalla "Se digitó una letra en un campo de tipo numérico "|
+|  | 4.2. Volver a la ventana principal |
+|  | 
