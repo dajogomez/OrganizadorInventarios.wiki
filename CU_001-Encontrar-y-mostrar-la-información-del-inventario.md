@@ -16,9 +16,10 @@
 
 | Actor | Sistema|
 | -----| ---- |  
-| | 1. busca la base de datos  |
-| | 2. se conecta a la base de datos |
-| | 3. muestra la información del inventario |
+| 1. pulsa el botón continuar |  | 
+| | 2. busca la base de datos  |
+| | 3. se conecta a la base de datos |
+| | 4. muestra la información del inventario |
 
 
 ## Excepciones
