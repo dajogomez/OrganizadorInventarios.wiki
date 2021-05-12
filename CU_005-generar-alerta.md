@@ -9,7 +9,7 @@
 | Datos entrada|  cantidad del producto. |
 | Datos salida| N/A |
 | Actor | Usuario |
-| Requerimiento  base  | RQ_004|
+| Requerimiento  base  | RQ_005|
 | Precondiciones  | Tener una base de datos para cargar con los siguientes datos: cantidad del proucto .   . N/A|
 | Postcondiciones | N/A |
 | Mockup| ![Alerta](https://user-images.githubusercontent.com/72029740/116322583-f3edcd80-a781-11eb-9b00-d37c3234206e.PNG) |
