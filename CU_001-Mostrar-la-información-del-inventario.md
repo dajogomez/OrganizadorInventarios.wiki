@@ -2,7 +2,7 @@
 | Campo| Información|
 | -----| ---- |
 | Autor | Juan Esteban Gómez  |
-| Nombre | Encontrar y mostrar la información del inventario |
+| Nombre | Mostrar la información del inventario |
 | Descripción | Mostrar la información del inventario con el siguiente formato: código, nombre, fecha de vencimiento, la fecha de registro , valor de cada producto , la cantidad comprada y la cantidad disponible|
 | Datos entrada| código, nombre, fecha de vencimiento, la fecha de registro y valor de cada producto , la cantidad comprada y la cantidad disponible. |
 | Datos salida| N/A |
