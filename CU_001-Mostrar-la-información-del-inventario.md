@@ -4,11 +4,11 @@
 | Autor | Juan Esteban Gómez  |
 | Nombre | Mostrar la información del inventario |
 | Descripción | Mostrar la información del inventario con el siguiente formato: código, nombre, fecha de vencimiento, la fecha de registro , valor de cada producto , la cantidad comprada y la cantidad disponible|
-| Datos entrada| código, nombre, fecha de vencimiento, la fecha de registro y valor de cada producto , la cantidad comprada y la cantidad disponible. |
+| Datos entrada| Código, nombre, fecha de vencimiento, la fecha de registro y valor de cada producto , la cantidad comprada y la cantidad disponible. |
 | Datos salida| N/A |
 | Actor | Usuario  |
 | Requerimiento  base  | RQ_001|
-| Precondiciones  | Tener la base de datos y la tabla para poder realizar el registro |
+| Precondiciones  | Tener la base de datos y la tabla para poder mostrar la información del inventario |
 | Postcondiciones | N/A |
 | Mockup| Muestra de la tabla ![tabla bases de datos](https://user-images.githubusercontent.com/72029740/118024675-97afaf80-b324-11eb-839b-9d9fc77cce35.PNG) |
 
