@@ -19,8 +19,8 @@
 | Actor | Sistema|
 | -----| ---- |
 | 1. Llena los campos de registro |  |
-| 2. Hace "Click" en el botón actualizar | |
-| |3. Validar que los datos no están vacíos  |
+| 2. Hace "Click" en el botón registrar | |
+| | 3. Validar que los datos no están vacíos  |
 | | 4. Validar que los datos correspondan al tipo de dato solicitado |
 | | 5. conectar con la tabla y la base de datos  |
 | | 6. registrar los datos en la tabla de la base de datos   |
@@ -29,7 +29,7 @@
 
 | Paso | Solución|
 | -----| ---- |
-| 3. Todos los campos están vacíos  | |
+| 3.Algún campo está vacío  | |
 |  |  3.1. No guarda los datos registrados |
 |  |  3.2. Mensaje en pantalla "algún campo está vacío |
 |  |  3.2. Volver a la ventana principal|
