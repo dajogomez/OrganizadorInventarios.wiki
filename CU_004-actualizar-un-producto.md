@@ -6,7 +6,7 @@
 | Autor | Juan Esteban Gómez  |
 | Nombre | Actualizar un producto |
 | Descripción | Debe poder actualizar un producto del inventario a través del código del producto solicitando los nuevos datos que son los siguientes: nombre, fecha de vencimiento, la fecha de registro y valor de cada producto y la cantidad comprada  |
-| Datos entrada| código, nombre, fecha de vencimiento, la fecha de registro y valor de cada producto y la cantidad comprada |
+| Datos entrada| Código, nombre, fecha de vencimiento, la fecha de registro y valor de cada producto y la cantidad comprada |
 | Datos salida| N/A |
 | Actor | Usuario |
 | Requerimiento  base  | RQ_004|
@@ -22,8 +22,8 @@
 | 2. Hace "Click" en el botón actualizar | |
 | | 3. Validar que los datos no están vacíos  |
 | | 4. Validar que los datos correspondan al tipo de dato solicitado |
-| | 5. conectar con la tabla y la base de datos  |
-| | 6. registrar los datos en la tabla de la base de datos   |
+| | 5. Conectar con la tabla y la base de datos  |
+| | 6. Registrar los datos en la tabla de la base de datos   |
 
 ## Excepciones
 
