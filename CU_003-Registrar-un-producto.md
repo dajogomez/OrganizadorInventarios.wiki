@@ -22,8 +22,8 @@
 | 2. Hace "Click" en el botón registrar | |
 | | 3. Validar que los datos no están vacíos  |
 | | 4. Validar que los datos correspondan al tipo de dato solicitado |
-| | 5. conectar con la tabla y la base de datos  |
-| | 6. registrar los datos en la tabla de la base de datos   |
+| | 5. Conectar con la tabla y la base de datos  |
+| | 6. Registrar los datos en la tabla de la base de datos   |
 
 ## Excepciones
 
