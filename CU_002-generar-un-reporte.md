@@ -10,7 +10,7 @@
 | Datos salida| archivo txt |
 | Actor | Usuario |
 | Requerimiento  base  | RQ_002|
-| Precondiciones  | Tener la base de datos y la tabla para poder realizar el registro |
+| Precondiciones  | Tener la base de datos y la tabla para poder realizar el informe |
 | Postcondiciones | N/A |
 | Mockup| ![Reporte](https://user-images.githubusercontent.com/72029740/116322340-7de96680-a781-11eb-9f77-be225d74832e.PNG) ![txt](https://user-images.githubusercontent.com/72029740/116322454-bc7f2100-a781-11eb-860b-2eacec0b43eb.PNG) |
 
@@ -30,7 +30,8 @@
 
 | Paso | Solución|
 | -----| ---- |
-| 2. No hay ninguna base de datos |2.1. Mensaje en pantalla "no hay ningún archivo" |
+| 2. No hay ninguna base de datos | |
+|  |2.1. Mensaje en pantalla "no hay ningún archivo" |
 |  |  2.2. Volver a la pantalla|
 | 3. La base de datos está vacía  | 3.1. no guarda la información en el txt|
 |  | 3.1. Mensaje en pantalla "la base de datos está vacía  " |
