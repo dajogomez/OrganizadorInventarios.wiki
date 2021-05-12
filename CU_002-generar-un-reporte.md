@@ -32,6 +32,7 @@
 | 2. No se conecta a la base de datos | |
 |  | 2.1 Mensaje en pantalla "No se pudo realizar la conexión a la base de datos o a la tabla "|
 |  | 2.2 Volver a la ventana principal |
-| 3. No hay registros en la base de datos  | 3.1. no guarda la información en el txt|
+| 3. No hay registros en la base de datos  | |
+|  |3.1. no guarda la información en el txt|
 |  | 3.1. Mensaje en pantalla " No se encuentran ningún registro en la base de datos   " |
 |  |  3.2. Volver a la ventana principal |
