@@ -36,4 +36,6 @@
 | 4. Se digita una letra en un campo numérico   | |
 |  | 4.1. Mensaje en pantalla "Se digitó una letra en un campo de tipo numérico "|
 |  | 4.2. Volver a la ventana principal |
-|  | 
+| 5. No se conecta a la base de datos | |
+|  | 5.1 Mensaje en pantalla "No se pudo realizar la conexión a la base de datos o a la tabla "|
+|  | 5.2 Volver a la ventana principal |
