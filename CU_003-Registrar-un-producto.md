@@ -5,7 +5,7 @@
 | -----| ---- |
 | Autor | Juan Esteban Gómez  |
 | Nombre | Registrar un producto |
-| Descripción | Debe poder registrar nuevos productos al inventario pidiendo los siguientes datos: código, nombre, fecha de vencimiento, la fecha de registro y valor de cada producto y la cantidad comprada; Luego de registrar los datos pulsar el botón Registrar.  |
+| Descripción | Debe poder registrar nuevos productos al inventario pidiendo los siguientes datos: código, nombre, fecha de vencimiento, la fecha de registro y valor de cada producto y la cantidad comprada; Luego de registrar los datos pulsar el botón Insertar.  |
 | Datos entrada| Código, nombre, fecha de vencimiento, la fecha de registro y valor de cada producto y la cantidad comprada |
 | Datos salida| N/A |
 | Actor | Usuario |
