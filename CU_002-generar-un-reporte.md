@@ -10,7 +10,7 @@
 | Datos salida| archivo txt |
 | Actor | Usuario |
 | Requerimiento  base  | RQ_002|
-| Precondiciones  | Tener una base de datos para consultar con los siguientes datos: código del producto, nombre del producto, fecha de vencimiento, valor de cada producto y la cantidad comprada.   . N/A|
+| Precondiciones  | Tener la base de datos y la tabla para poder realizar el registro |
 | Postcondiciones | N/A |
 | Mockup| ![Reporte](https://user-images.githubusercontent.com/72029740/116322340-7de96680-a781-11eb-9f77-be225d74832e.PNG) ![txt](https://user-images.githubusercontent.com/72029740/116322454-bc7f2100-a781-11eb-860b-2eacec0b43eb.PNG) |
 
