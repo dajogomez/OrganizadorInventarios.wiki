@@ -12,7 +12,7 @@
 | Requerimiento  base  | RQ_004|
 | Precondiciones  | Tener la base de datos y la tabla para poder actualizar el registro |
 | Postcondiciones | N/A |
-| Mockup| ![Actualizacion](https://user-images.githubusercontent.com/72029740/116322504-d9b3ef80-a781-11eb-8c85-ab9c1235ac3c.PNG) |
+| Mockup| ![mockupRegistro](https://user-images.githubusercontent.com/72029740/118027808-f7f42080-b327-11eb-99c5-55c7e04bf011.PNG) |
 
 ## Flujo
 
