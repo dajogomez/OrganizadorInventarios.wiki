@@ -6,7 +6,7 @@
 | Descripción | Mostrar la información del inventario con el siguiente formato: código, nombre, fecha de vencimiento, la fecha de registro , valor de cada producto , la cantidad comprada y la cantidad disponible|
 | Datos entrada| código, nombre, fecha de vencimiento, la fecha de registro y valor de cada producto , la cantidad comprada y la cantidad disponible. |
 | Datos salida| N/A |
-| Actor | N/A |
+| Actor | Usuario  |
 | Requerimiento  base  | RQ_001|
 | Precondiciones  | Tener la base de datos y la tabla para poder realizar el registro |
 | Postcondiciones | N/A |
@@ -16,10 +16,10 @@
 
 | Actor | Sistema|
 | -----| ---- |  
-| 1. pulsa el botón continuar |  | 
-| | 2. busca la base de datos  |
-| | 3. se conecta a la base de datos |
-| | 4. muestra la información del inventario |
+| 1. Pulsa el botón continuar |  | 
+| | 2. Busca la base de datos  |
+| | 3. Se conecta a la base de datos |
+| | 4. Muestra la información del inventario |
 
 
 ## Excepciones
