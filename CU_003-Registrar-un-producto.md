@@ -6,7 +6,7 @@
 | Autor | Juan Esteban Gómez  |
 | Nombre | Registrar un producto |
 | Descripción | Debe poder registrar nuevos productos al inventario pidiendo los siguientes datos: código, nombre, fecha de vencimiento, la fecha de registro y valor de cada producto y la cantidad comprada  |
-| Datos entrada| código, nombre, fecha de vencimiento, la fecha de registro y valor de cada producto y la cantidad comprada |
+| Datos entrada| Código, nombre, fecha de vencimiento, la fecha de registro y valor de cada producto y la cantidad comprada |
 | Datos salida| N/A |
 | Actor | Usuario |
 | Requerimiento  base  | RQ_002|
