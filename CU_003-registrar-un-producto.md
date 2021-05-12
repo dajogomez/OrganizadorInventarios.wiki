@@ -10,7 +10,7 @@
 | Datos salida| N/A |
 | Actor | Usuario |
 | Requerimiento  base  | RQ_002|
-| Precondiciones  | Tener un archivo de Excel para cargar con los siguientes campos: código del producto, nombre del producto, fecha de vencimiento, valor de cada producto y la cantidad comprada    . N/A|
+| Precondiciones  | Tener la base de datos y la tabla para poder realizar el registro |
 | Postcondiciones | N/A |
 | Mockup| ![Actualizacion](https://user-images.githubusercontent.com/72029740/116322504-d9b3ef80-a781-11eb-8c85-ab9c1235ac3c.PNG) |
 
@@ -18,11 +18,11 @@
 
 | Actor | Sistema|
 | -----| ---- |
-| 1. llena los campos de registro |  |
-| 2. hace "Click" en el botón actualizar | |
-| |3. validar que los datos no están vacíos  |
-| | 4. validar que los datos correspondan al tipo de dato solicitado |
-| | 5. guarda los datos registrados en el archivo de Excel  |
+| 1. Llena los campos de registro |  |
+| 2. Hace "Click" en el botón actualizar | |
+| |3. Validar que los datos no están vacíos  |
+| | 4. Validar que los datos correspondan al tipo de dato solicitado |
+| | 5. Guarda los datos registrados en el archivo de Excel  |
 
 ## Excepciones
 
