@@ -10,7 +10,7 @@
 | Requerimiento  base  | RQ_001|
 | Precondiciones  | Tener la base de datos y la tabla para poder realizar el registro |
 | Postcondiciones | N/A |
-| Mockup| Muestra de la tabla ![tabla de Excel](https://user-images.githubusercontent.com/72029740/116322226-382c9e00-a781-11eb-8442-1745eaacd482.PNG) |
+| Mockup| Muestra de la tabla ![tabla bases de datos](https://user-images.githubusercontent.com/72029740/118024675-97afaf80-b324-11eb-839b-9d9fc77cce35.PNG) |
 
 ## Flujo
 
