@@ -19,20 +19,19 @@
 | Actor | Sistema|
 | -----| ---- |
 | 1. usa el botón para generar el reporte |  |
-| | 2. busca la base de datos |
-| | 3. verifica que los datos estén diligenciados |
-| | 4. toma la información de la base de datos  |
-| | 5. los guarda temporalmente  |
-| | 6. crea un archivo txt  |
-| | 7. pasa la información guardada al archivo txt  |
+| | 2. Se conecta a la base de datos |
+| | 3. toma la información de la base de datos  |
+| | 4. los guarda temporalmente  |
+| | 5. crea un archivo txt  |
+| | 6. pasa la información guardada al archivo txt  |
 
 ## Excepciones
 
 | Paso | Solución|
 | -----| ---- |
-| 2. No hay ninguna base de datos | |
-|  |2.1. Mensaje en pantalla "no hay ningún archivo" |
-|  |  2.2. Volver a la pantalla|
-| 3. La base de datos está vacía  | 3.1. no guarda la información en el txt|
-|  | 3.1. Mensaje en pantalla "la base de datos está vacía  " |
+| 2. No se conecta a la base de datos | |
+|  | 2.1 Mensaje en pantalla "No se pudo realizar la conexión a la base de datos o a la tabla "|
+|  | 2.2 Volver a la ventana principal |
+| 3. No hay registros en la base de datos  | 3.1. no guarda la información en el txt|
+|  | 3.1. Mensaje en pantalla " No se encuentran ningún registro en la base de datos   " |
 |  |  3.2. Volver a la ventana principal |
