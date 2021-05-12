@@ -10,7 +10,7 @@
 | Datos salida| N/A |
 | Actor | Usuario |
 | Requerimiento  base  | RQ_006|
-| Precondiciones  | |
+| Precondiciones  | N/A |
 | Postcondiciones | N/A |
 | Mockup| N/A |
 
