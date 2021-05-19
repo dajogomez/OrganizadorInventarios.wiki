@@ -1,10 +1,10 @@
-### Generar un reporte 
+### Generar una alerta 
 ## Identificación
 
 | Campo| Información|
 | -----| ---- |
 | Autor | Juan Esteban Gómez  |
-| Nombre | Generar un reporte |
+| Nombre | Generar una alerta |
 | Descripción | Debe generar una alerta en pantalla cada vez que se haga un reporte cuando queden dos existencias de un producto en el inventario |
 | Datos entrada|  Cantidad del producto. |
 | Datos salida| N/A |
