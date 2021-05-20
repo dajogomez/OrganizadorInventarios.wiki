@@ -4,7 +4,7 @@
 | Autor | Juan Esteban Gómez  |
 | Nombre | Mostrar la información del inventario |
 | Descripción | Mostrar la información del inventario con el siguiente formato: código del producto, nombre del producto, fecha de vencimiento del producto, la fecha de registro en el inventario , valor de cada producto , la cantidad comprada y la cantidad disponible|
-| Datos entrada| Código, nombre, fecha de vencimiento, la fecha de registro y valor de cada producto , la cantidad comprada y la cantidad disponible. |
+| Datos entrada| Código del producto , nombre del producto, fecha de vencimiento del producto,  la fecha de registro y valor de cada producto , la cantidad comprada y la cantidad disponible. |
 | Datos salida| N/A |
 | Actor | Usuario  |
 | Requerimiento  base  | RQ_001|
