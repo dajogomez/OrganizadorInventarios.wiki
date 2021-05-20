@@ -16,7 +16,7 @@
 
 | Actor | Sistema|
 | -----| ---- |  
-| 1. Pulsa el botón continuar |  | 
+| 1. Abre la aplicación |  | 
 | | 2. Busca la base de datos  |
 | | 3. Se conecta a la base de datos |
 | | 4. Muestra la información del inventario |
