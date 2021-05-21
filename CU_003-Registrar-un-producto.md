@@ -24,6 +24,9 @@
 | | 4. Validar que los datos correspondan al tipo de dato solicitado |
 | | 5. Conectar con la tabla y la base de datos  |
 | | 6. Registrar los datos en la tabla de la base de datos   |
+| 7. Hace "Click" en el botón Limpiar|  |
+| |  8. el sistema limpia los campos de registro|
+| |  9. Mensaje en pantalla " Se limpiaron los campos correctamente "|
 
 ## Excepciones
 
