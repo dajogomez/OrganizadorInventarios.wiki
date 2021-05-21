@@ -5,7 +5,7 @@
 | -----| ---- |
 | Autor | Juan Esteban Gómez  |
 | Nombre | Actualizar un producto |
-| Descripción | Debe poder actualizar un producto del inventario a través del código del producto solicitando los nuevos datos que son los siguientes: nombre, fecha de vencimiento, la fecha de registro y valor de cada producto y la cantidad comprada; luego de haber registrado los nuevos datos se actualizará pulsando un botón   |
+| Descripción | Debe poder actualizar un producto del inventario a través del código del producto solicitando los nuevos datos que son los siguientes: nombre del producto, fecha de vencimiento del producto, la fecha de registro y valor de cada producto y la cantidad comprada; luego de haber registrado los nuevos datos se actualizará pulsando un botón   |
 | Datos entrada| Código, nombre, fecha de vencimiento, la fecha de registro y valor de cada producto y la cantidad comprada |
 | Datos salida| N/A |
 | Actor | Usuario |
